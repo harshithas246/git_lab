@@ -1,6 +1,5 @@
-<<<<<<< HEAD
+
 I like to study git
 hello 1
 =======
 work in progress
->>>>>>> 398cade (hello)
