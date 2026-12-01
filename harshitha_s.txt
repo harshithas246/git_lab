@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 I like to study git
-hello 
+hello 1
 =======
 work in progress
 >>>>>>> 398cade (hello)
